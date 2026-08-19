@@ -1,0 +1,82 @@
+@model MVC_2026.Cliente
+
+@{
+    ViewData["Title"] = "Cadastro de Clientes";
+}
+
+<div class="container">
+
+    <h1 class="text-center mt-3 fw-bold">Cadastro de Cliente</h1>
+
+    <form action="#" method="get">
+        <div class="row">
+            <div class="col-3">
+                <label asp-for="Id">Código</label>
+                <input type="number" class="form-control" placeholder="Código do Cliente..." asp-for="Id">
+            </div>
+            <div class="col">
+                <label asp-for="Nome">Nome Completo</label>
+                <input type="text" class="form-control" placeholder="Nome Completo..." asp-for="Nome">
+            </div>
+
+        </div>
+        <div class="col">
+            <label asp-for="Endereco"></label>
+            <input type="textarea" class="form-control" placeholder="endereço..." asp-for="Endereco">
+        </div>
+        <div class="row">
+            <div class="col-5">
+                <label asp-for="Bairro"></label>
+                <input type="textarea" class="form-control" placeholder="Bairro..." asp-for="Bairro">
+            </div>
+            <div class="col-5">
+                <label asp-for="Cidade"></label>
+                <input type="textarea" class="form-control" placeholder="endereço..." asp-for="Cidade">
+            </div>
+            <div class="col-2">
+                <label asp-for="UF"></label>
+                <input type="textarea" class="form-control" placeholder="UF..." asp-for="UF">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-6">
+                <label asp-for="CEP"></label>
+                <input type="textarea" class="form-control" placeholder="CEP..." asp-for="CEP">
+            </div>
+            <div class="col-6">
+                <label asp-for="CPF"></label>
+                <input type="textarea" class="form-control" placeholder="CPF..." asp-for="CPF">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-5">
+                <label asp-for="DataNascimento"></label>
+                <input type="date" class="form-control" placeholder="CEP..." asp-for="DataNascimento">
+            </div>
+            <div class="col-7">
+                <label asp-for="Celular"></label>
+                <input type="text" class="form-control" placeholder="(12) 34 567-890" asp-for="Celular">
+            </div>
+        </div>
+                    <div class="col">
+                <label asp-for="Email"></label>
+                <input type="text" class="form-control" placeholder="email" asp-for="Email">
+            </div>
+                    <div class="col">
+                <label asp-for="Observacao"></label>
+                <input type="text" class="form-control" placeholder="Digite aqui" asp-for="Observacao">
+            </div>
+
+        <div class="row mt-5">
+            <div class="col text-center">
+                <input type="reset" value="Limpar" class="w-50 btn btn-outline-secondary" />
+            </div>
+            <div class="col text-center">
+                <input type="submit" value="Enviar" class="w-50 btn btn-primary" />
+            </div>
+        </div>
+
+    </form>
+
+    
+</div>
